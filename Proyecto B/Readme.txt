@@ -1,1 +1,1 @@
-Información sobre el proyecto B
+Actividades realizadas sobre el Nivel 2
